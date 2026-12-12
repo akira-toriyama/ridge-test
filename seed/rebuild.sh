@@ -1,12 +1,12 @@
 #!/bin/sh
 # seed/rebuild.sh — regenerate .furrow/ from seed/. epics.ndjson and tasks.ndjson
-# are furrow-test's files copied verbatim (the story is edited there, never
-# here). The one ridge-test addition is the closed box at the end: ridge's box
-# views and the satisfied epic dep need one and the restaurant story has none;
-# it has no members, so the task count stays furrow-test's. Every id changes on
-# each run. config.toml and meta.json are kept; the staged deletions and the
-# new shards ride `furrow sync` together, and `baseline` then moves to that
-# commit.
+# are furrow-usage-example's files copied verbatim (the story is edited there,
+# never here). The one ridge-test addition is the closed box at the end: ridge's
+# box views and the satisfied epic dep need one and the restaurant story has none;
+# it has no members, so the task count stays furrow-usage-example's. Every id
+# changes on each run. config.toml and meta.json are kept; the staged deletions
+# and the new shards ride `furrow sync` together, and `baseline` then moves to
+# that commit.
 set -eu
 cd "$(dirname "$0")/.."
 git rm -rq --ignore-unmatch .furrow/tasks .furrow/bodies .furrow/epics
